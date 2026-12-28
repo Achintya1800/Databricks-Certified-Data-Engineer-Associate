@@ -111,12 +111,3 @@ timed conditions before checking answers.
 
 If you studied for this exam before May 2026, read module 32 first. A lot of the
 tooling was renamed, and older material is not always wrong so much as out of date.
-
-## Licence
-
-Free to download and use for your own study. Please don't repackage or resell them.
-Every slide is marked with admin@sthithapragna.com — questions, corrections and
-permission requests all go there.
-
-_Slides last updated September 2026. This exam changed in May 2026 and Databricks_
-_ships changes often — always check the official exam guide for the current version._
