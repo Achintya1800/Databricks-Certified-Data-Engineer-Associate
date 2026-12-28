@@ -4,8 +4,6 @@ Every slide from the video series, free to download. 1018 slides across 34 modul
 and 3 full practice exams.
 
 **Watch the series:** https://youtu.be/3cTu6gQCEWs  
-**Contact:** admin@sthithapragna.com
-
 ---
 
 ## Download
